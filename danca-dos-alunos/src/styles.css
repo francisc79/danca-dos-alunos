@@ -303,3 +303,116 @@ body {
   .student-name { font-size: 16px; }
   .student-row { min-height: 88px; }
 }
+
+
+/* Paleta infantil vibrante: cores vivas, sem tons pastel */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fffdf5;
+  --panel: #ffffff;
+  --panel2: #fff2c2;
+  --line: #f1dca5;
+  --text: #34264f;
+  --muted: #746b80;
+  --accent: #ff4d2e;
+  --accent2: #e93662;
+  --green: #079b62;
+  --danger: #e32636;
+  --shadow: 0 12px 30px rgba(79, 49, 95, .12);
+}
+body {
+  background:
+    radial-gradient(ellipse at 4% 4%, rgba(255, 205, 45, .20), transparent 25rem),
+    radial-gradient(ellipse at 96% 24%, rgba(31, 174, 235, .16), transparent 28rem),
+    var(--bg);
+}
+.sidebar {
+  background: linear-gradient(180deg, #174bd6 0%, #5534c9 100%);
+  border-right: 0;
+}
+.brand strong, .brand span, .nav-label, .version { color: #fff; }
+.brand-mark {
+  background: linear-gradient(145deg, #ffcf22, #ff642d);
+  color: #38245d;
+  box-shadow: 0 6px 18px rgba(20, 20, 60, .2);
+}
+.nav-item { color: #e4eaff; }
+.nav-item:hover, .nav-item.active {
+  background: rgba(255,255,255,.18);
+  color: #fff;
+}
+.nav-item.active { box-shadow: inset 4px 0 #ffdf36; }
+.offline-card {
+  background: rgba(255,255,255,.13);
+  border-color: rgba(255,255,255,.25);
+  color: #fff;
+}
+.offline-card small { color: #e0e7ff; }
+.online-dot { background: #38e28e; }
+.topbar { background: rgba(255,253,245,.96); border-bottom-color: #f1dca5; }
+.create-card {
+  background: linear-gradient(110deg, #ffdf37 0%, #ff8b28 48%, #ff5c51 100%);
+  border: 0;
+  color: #43254b;
+  box-shadow: 0 8px 20px rgba(237, 119, 39, .20);
+}
+.create-copy span { color: #633d42; }
+.create-icon, .presentation-icon {
+  background: #fff;
+  color: #ef4e36;
+}
+.create-form input, .add-student-form input, .edit-row input {
+  background: #fff;
+  border-color: #e9d8ae;
+  color: var(--text);
+}
+.primary-button {
+  background: linear-gradient(135deg, #ff4d2e, #e92761);
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(225, 48, 75, .22);
+}
+.primary-button:hover { background: #d92750; }
+.secondary-button { background: #fff; border-color: #e8d9b7; color: #4a3470; }
+.text-button { color: #e93662; }
+.presentation-card { border-radius: 16px; border-color: #f1dca5; }
+.presentation-card:nth-child(4n+1) { background: #fff1b8; }
+.presentation-card:nth-child(4n+2) { background: #dff4ff; }
+.presentation-card:nth-child(4n+3) { background: #e2f8df; }
+.presentation-card:nth-child(4n+4) { background: #ffe2eb; }
+.presentation-card.chosen { border: 2px solid #ff5a35; }
+.student-list { border-color: #efdcae; }
+.student-row-wrap:nth-child(4n+1) .student-number { background: #ffcf28; color: #573600; }
+.student-row-wrap:nth-child(4n+2) .student-number { background: #27b9ed; color: #073d64; }
+.student-row-wrap:nth-child(4n+3) .student-number { background: #42c879; color: #064b2b; }
+.student-row-wrap:nth-child(4n+4) .student-number { background: #ff668c; color: #65142f; }
+.student-row.active { background: #fff0a8; }
+.student-row.active .student-track { color: #d83b26; }
+.student-row .icon-button { background: #fff4d7; border-color: #f0dfb4; color: #5c4c70; }
+.student-row .play-button { background: #ffcf28; color: #583700; }
+.student-row .play-button.selected { background: #ff5a35; color: #fff; }
+.icon-button.danger:hover { background: #ffe0e3; color: #d91f38; }
+.presentation-tip { background: #dff4ff; border-color: #9bdcf6; color: #145c87; }
+.presentation-tip strong { color: #174b72; }
+.presentation-tip span { color: #376a89; }
+.player-dock { background: linear-gradient(0deg, rgba(255,253,245,.99) 75%, transparent); }
+.player-panel {
+  background: linear-gradient(110deg, #174bd6 0%, #6636c9 55%, #d82d75 100%);
+  border: 2px solid #fff;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(48, 48, 145, .25);
+}
+.album-icon { background: #ffcf28; color: #45316c; }
+.now-copy .muted, .timeline, .volume-control { color: #f0edff; }
+.now-copy .eyebrow { color: #ffdf45; }
+.timeline input, .volume-control input, .setting-volume input { accent-color: #ffdf36; }
+.control-button { color: #fff; }
+.main-play { background: #ffdf36; color: #3d2c70; }
+.settings-card { border-color: #efdcae; }
+.setting-row select { background: #fff6d9; border-color: #ead9aa; color: #45345f; }
+.setting-row input[type=checkbox] { accent-color: #ff4d2e; }
+.warning-note { background: #fff0bd; color: #795000; }
+.search-box { background: #fff; border-color: #e9d8ae; }
+@media (max-width: 760px) {
+  .mobile-menu { color: #174bd6; }
+  .topbar { background: rgba(255,253,245,.98); }
+}

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/playerbar.tsx","./src/components/studentrow.tsx","./src/hooks/useaudioplayer.ts","./src/services/audioservice.ts","./src/services/backupservice.ts","./src/services/database.ts","./src/types/index.ts"],"version":"5.9.3"}

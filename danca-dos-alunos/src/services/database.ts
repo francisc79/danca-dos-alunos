@@ -66,7 +66,7 @@ export const db = {
   async getSettings(): Promise<AppSettings> {
     const database = await dbPromise
     return (await database.get('settings', 'settings')) ?? {
-      id: 'settings', volume: 0.8, autoNext: false, theme: 'dark'
+      id: 'settings', volume: 0.8, autoNext: false, theme: 'light'
     }
   },
   async exportAll() {

@@ -22,7 +22,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [students, setStudents] = useState<Student[]>([])
   const [audioNames, setAudioNames] = useState<Record<string, string>>({})
-  const [settings, setSettings] = useState<AppSettings>({ id: 'settings', volume: 0.8, autoNext: false, theme: 'dark' })
+  const [settings, setSettings] = useState<AppSettings>({ id: 'settings', volume: 0.8, autoNext: false, theme: 'light' })
   const [search, setSearch] = useState('')
   const [newPresentation, setNewPresentation] = useState('')
   const [newStudent, setNewStudent] = useState('')
@@ -64,7 +64,13 @@ export default function App() {
     ;(async () => {
       const [prefs, items] = await Promise.all([db.getSettings(), db.getPresentations()])
       if (!alive) return
-      setSettings(prefs)
+      const teacherThemeApplied = localStorage.getItem('danca-teacher-theme-v1')
+      const initialPrefs = teacherThemeApplied ? prefs : { ...prefs, theme: 'light' as const }
+      if (!teacherThemeApplied) {
+        await db.saveSettings(initialPrefs)
+        localStorage.setItem('danca-teacher-theme-v1', '1')
+      }
+      setSettings(initialPrefs)
       items.sort((a, b) => b.updatedAt - a.updatedAt)
       setPresentations(items)
       if (items[0]) setSelectedId(items[0].id)
